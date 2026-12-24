@@ -6,25 +6,29 @@
         <script src="https://cdn.tailwindcss.com"></script>
         <script src="script.js" defer></script>
     </head>
-    <body class="text-center bg-[#0e0f36]">
+    <body class="text-left bg-[#0e0f36]">
         <div class="flex place-content-end items-center h-[60px] bg-[#020321] rounded-xl border-b-[3px] border-b-[#0007c4] m-2 sticky top-0"><!--navbar-->
             <a href="#about" class="text-[#bfbfbf] m-1">About</a>
             <a href="#projects" class="text-[#bfbfbf] m-1 mr-0">Projects</a>
             <button id="menubutton" class="mx-2"><img id="menuicon" src="assets/menu-removebg.png" class="w-[40px]"/></button>
-            <nav id="barmenu" class="invisible absolute bg-[#020321] flex-none mr-11 mt-[70px]">
+            <nav id="barmenu" class="invisible absolute bg-[#020321] flex-none mr-11 mt-[70px] p-3 rounded-xl">
                 <ul class="flex flex-col">
-                    <a class="text-[#bfbfbf]">h</a>
-                    <a class="text-[#bfbfbf]">h</a>
+                    <a id="blogb" href="blog.html" class="text-[#bfbfbf] rounded-2xl hover:bg-[#0e0f36] p-2">Blog</a>
+                    <a id="contactb" href="#contact" class="text-[#bfbfbf] rounded-2xl hover:bg-[#0e0f36] p-2">Contact me</a>
                 </ul>
             </nav>
         </div>
-        <h1 class="text-blue-500 text-5xl font-bold underline underline-offset-[11px] decoration-2">Hi!, I'm Adeo</h1>
-        <p class="mt-3 text-[#bfbfbf]">This is my personal portfolio uwu</p>
-        <div id="about" class="scroll-mt-[62px]">
+        <div id="main" class="m-8">
+            <h1 class="text-blue-500 text-5xl font-bold underline underline-offset-[11px] decoration-2">Hi!, I'm Adeo</h1>
+            <p class="mt-3 text-[#bfbfbf]">This is my personal portfolio uwu</p>
+        </div>
+        <div id="about" class="scroll-mt-[62px] m-5">
             <h2 class="text-emerald-500 text-4xl mt-8">About me</h2>
             <p class="text-[#bfbfbf] my-3">I'm 16 years old, I'm a student and I like tech stuff, building software, and listening to 70's brittish rock :3</p>
             <img src="assets/image.png" alt="a chicken lol" class="w-64 rounded-lg shadow-lg mx-auto"/>
         </div>
-        <a href="https://github.com/habacuq11" class="text-[#dca9f5]"><img src="assets/ceeaf6cc9ee44a3724624c10d75e68cc.png" class="mx-auto w-12"><p>My GitHub</p></a>
+        <div id="contact" class="scroll-mt-[62px] p-3 m-5 text-center flex place-content-center">
+            <a href="https://github.com/habacuq11" class="text-[#dca9f5]"><img src="assets/ceeaf6cc9ee44a3724624c10d75e68cc.png" class="mx-auto w-12"><p>My GitHub</p></a>
+        </div>
     </body>
 </html>
