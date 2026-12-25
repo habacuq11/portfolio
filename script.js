@@ -3,6 +3,8 @@ const menu = document.getElementById("barmenu");
 const icon = document.getElementById("menuicon");
 const contactb = document.getElementById("contactb");
 const blogb = document.getElementById("blogb");
+const themeb = document.getElementById("themeb");
+const html = document.getElementById("html");
 
 function hm(){
     menu.classList.toggle("visible");
@@ -24,7 +26,7 @@ btn.addEventListener("click", () => {
     hm();
 });
 
-var menubtns = false;
+let menubtns = false;
 contactb.addEventListener("click", () => {
     menubtns = true;
     if(menubtns){
@@ -32,10 +34,21 @@ contactb.addEventListener("click", () => {
     menubtns = false;
     };
 });
+
 blogb.addEventListener("click", () => {
     menubtns = true;
     if(menubtns){
     hm();
     menubtns = false;
     };
+});
+
+themeb.addEventListener("click", () =>{
+    menubtns = true;
+    if(menubtns){
+    hm();
+    menubtns = false;
+    };
+    html.classList.toggle("invert");
+    html.classList.toggle("rotate-180")
 });
